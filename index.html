@@ -25,14 +25,31 @@ a{color:var(--green)}a:focus-visible{outline:3px solid #d39a2d;outline-offset:3p
 .go{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:12px 22px;border-radius:4px;margin-top:8px}
 #privacy{border-top:1px solid var(--line);padding-top:48px}
 footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--soft);font-size:16px}
+.fish{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin-top:16px}.fish img{aspect-ratio:23/11}li{margin-bottom:8px}.share{border:0;font:inherit;cursor:pointer}nav{margin-top:20px}nav a{color:#fff;margin-right:20px}#credits{font-size:15px;color:var(--soft)}
 </style></head><body>
-<header><h1>Fly Fishing VR</h1><p>Cast with your own arm. Strip the line in with your hand. A VR fishing game for Meta Quest.</p></header>
+<header><h1>Fly Fishing VR</h1><p>Cast with your own arm. Strip the line in with your hand. A VR fishing game for Meta Quest.</p><nav><a href="#game">The game</a><a href="#fish">The fish</a><a href="#ideas">Ideas</a><a href="#help">Help</a></nav></header>
 <main>
 <section><h2>Free during Early Access</h2>
 <p>The game is not out yet and there is no date. When Early Access opens it will be free, with two places to fish: Lærdal and Långan.</p>
 <div class="places"><figure><img src="laerdal.jpg" alt="VR fishing in Lærdal: an angler casts a fly line over a Norwegian fjord"><figcaption>Lærdal, a Norwegian fjord</figcaption></figure>
 <figure><img src="langan.jpg" alt="Långan in Fly Fishing VR: an open river between snowy banks and frosted trees"><figcaption>Långan, a Swedish river in the snow</figcaption></figure></div>
 <p style="margin-top:24px">The other places in the game will say "Not available in Early Access".</p></section>
+<section id="game"><h2>What you do in the game</h2>
+<ul><li><b>Cast</b> with your own arm. No button casts for you.</li><li><b>Hold the line</b> with your finger and strip it in with your other hand.</li><li><b>Fight the fish.</b> The rod bends, and the line can break.</li><li><b>Land it</b> in your own net, then let it go, keep it or take a photo.</li><li><b>Visit the shop,</b> fill your fly box and get better rods.</li><li><b>Rest</b> in the cabin by the fjord.</li></ul>
+<p>We are also testing a fishing log and a tape on your belt, so you can measure the fish yourself.</p></section>
+<section id="fish"><h2>The fish</h2><p>Nine kinds of fish in Early Access. All pictures are from the game, and it is still being worked on.</p>
+<h3>In Lærdal</h3><div class="fish"><figure><img loading="lazy" src="fish/sea-trout.jpg" alt="Sea trout in Fly Fishing VR"><figcaption><b>Sea trout</b><br>A brown trout that went to sea and came back silver.</figcaption></figure>
+<figure><img loading="lazy" src="fish/atlantic-salmon.jpg" alt="Atlantic salmon in Fly Fishing VR"><figcaption><b>Atlantic salmon</b><br>The rare big one. Hold on.</figcaption></figure>
+<figure><img loading="lazy" src="fish/mackerel.jpg" alt="Mackerel in Fly Fishing VR"><figcaption><b>Mackerel</b><br>Striped, quick and strong for its size.</figcaption></figure>
+<figure><img loading="lazy" src="fish/cod.jpg" alt="Cod in Fly Fishing VR"><figcaption><b>Cod</b><br>Lives deep, with a barbel on its chin.</figcaption></figure>
+<figure><img loading="lazy" src="fish/saithe.jpg" alt="Saithe in Fly Fishing VR"><figcaption><b>Saithe</b><br>Dark back, straight pale line along the side.</figcaption></figure>
+<figure><img loading="lazy" src="fish/pollack.jpg" alt="Pollack in Fly Fishing VR"><figcaption><b>Pollack</b><br>Golden, with a line that bends over the fin.</figcaption></figure>
+<figure><img loading="lazy" src="fish/poor-cod.jpg" alt="Poor cod in Fly Fishing VR"><figcaption><b>Poor cod</b><br>The little copper cousin of the cod.</figcaption></figure></div><h3>In Långan</h3><div class="fish"><figure><img loading="lazy" src="fish/grayling.jpg" alt="Grayling in Fly Fishing VR"><figcaption><b>Grayling</b><br>The lady of the stream, with a back fin like a sail.</figcaption></figure>
+<figure><img loading="lazy" src="fish/brown-trout.jpg" alt="Brown trout in Fly Fishing VR"><figcaption><b>Brown trout</b><br>Golden sides, black and red spots.</figcaption></figure></div><h3>Later</h3><div class="fish"><figure><img loading="lazy" src="fish/rainbow-trout.jpg" alt="Rainbow trout in Fly Fishing VR"><figcaption><b>Rainbow trout</b><br>Waits in the Lake, which is not open in Early Access.</figcaption></figure></div></section>
+<section id="ideas"><h2>Ideas from players</h2><p>People on our Discord send us ideas, and we read all of them.</p>
+<ul><li><b>Hold the fish in your hands.</b> We are building it and testing it now.</li><li><b>Weigh your catch, and go for a record.</b> The game already shows the weight. Records are being worked on.</li></ul>
+<p>Got a better one? Tell us. When people have played the game, their real reviews will be shown here.</p>
+<a class="go" href="https://discord.gg/mUdg6eSYcH">Send us your idea</a> <button class="go share" type="button" hidden>Share with a friend</button></section>
 <section id="questions"><h2>Questions about the game</h2>
 <h3>What is Fly Fishing VR?</h3><p>A fly fishing game in virtual reality. You swing the rod with your own arm, the line rolls out over the water, and you bring it in with your hand.</p>
 <h3>Which headsets does it work on?</h3><p>We are making it for Meta Quest 3 and Quest 3S. Quest 2 has not been tested yet.</p>
@@ -49,8 +66,12 @@ footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var
 <h3>What we collect</h3><p>The game does not collect your name, e-mail address, location or any other personal data. It has no ads and no tracking.</p>
 <h3>Microphone</h3><p>In the fly shop you can say what you want to buy. The game asks for microphone access the first time you talk to the shop clerk. Speech is recognised on your headset. The game never records, stores or sends your voice. If you say no, the shop works with buttons.</p>
 <h3>Meta</h3><p>If you got the game from the Meta Horizon Store, the game asks Meta's platform whether your account has it. Meta handles this under its own privacy policy. The game does not keep your account information.</p>
+<h3>Age group</h3><p>The game also asks Meta which age group your account belongs to. It saves only one answer on your headset: child or not. This is used to turn off online play for children. We never see the answer and it is not sent to anyone.</p>
 <h3>If you write to us</h3><p>If you send us an e-mail, we use your address only to answer you. Ask us to delete your e-mail and we will.</p>
 <h3>Children</h3><p>The game is made for all ages. Meta requires players on its headsets to be at least 10, and players aged 10 to 12 need an account managed by a parent. We do not knowingly collect personal data from children.</p>
 <h3>Changes</h3><p>If an update adds online play or anything else that sends data, this policy is updated before that update is released.</p>
-</section></main>
-<footer>Trankan Studios</footer></body></html>
+</section>
+<section id="credits"><h2>Credits</h2><p>Some fish are made with photos and models that others share under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed by us. Photos on iNaturalist: mnauky, Gregory Wada, Jenny Saito, Niki Hubbard, Bruce Deagle, Aaron Wallace, Bob, Andrea Battisti, Ludovic Trochadero, Oleg Kosterin. Models on Sketchfab: Fayer Wildlife 3D (brown trout), MTSUichthyology (mackerel). Ground and far land: (c) Kartverket, (c) Lantmäteriet, and Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0, changed.</p></section>
+</main>
+<footer>Trankan Studios</footer>
+<script>const b=document.querySelector(".share");if(navigator.share){b.hidden=false;b.onclick=()=>navigator.share({title:"Fly Fishing VR",url:"https://alisverige53.github.io/fly-fishing-vr/"}).catch(()=>{})}</script></body></html>
